@@ -1,0 +1,102 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 1326 >>
+stream
+BT
+/F1 18 Tf
+72 760 Td
+(REST Basics for Rental Scout) Tj
+/F1 11 Tf
+0 -28 Td
+() Tj
+0 -17 Td
+(REST is a simple way for the frontend and backend to talk.) Tj
+0 -17 Td
+(Your frontend asks a URL. Your backend sends data back.) Tj
+0 -17 Td
+() Tj
+0 -17 Td
+(Example:) Tj
+0 -17 Td
+(GET /api/rentals) Tj
+0 -17 Td
+(Meaning: Give me all rental homes.) Tj
+0 -17 Td
+() Tj
+0 -17 Td
+(Common REST actions:) Tj
+0 -17 Td
+(GET    /api/rentals      - get all rentals) Tj
+0 -17 Td
+(GET    /api/rentals/1    - get one rental) Tj
+0 -17 Td
+(POST   /api/rentals      - add a new rental) Tj
+0 -17 Td
+(PUT    /api/rentals/1    - update rental 1) Tj
+0 -17 Td
+(DELETE /api/rentals/1    - delete rental 1) Tj
+0 -17 Td
+() Tj
+0 -17 Td
+(Simple meanings:) Tj
+0 -17 Td
+(GET = read data) Tj
+0 -17 Td
+(POST = create new data) Tj
+0 -17 Td
+(PUT = update existing data) Tj
+0 -17 Td
+(DELETE = remove data) Tj
+0 -17 Td
+() Tj
+0 -17 Td
+(Backend route example:) Tj
+0 -17 Td
+(app.get\('/api/rentals', \(req, res\) => {) Tj
+0 -17 Td
+(  res.json\(rentals\)) Tj
+0 -17 Td
+(}\)) Tj
+0 -17 Td
+() Tj
+0 -17 Td
+(Frontend fetch example:) Tj
+0 -17 Td
+(fetch\('http://localhost:3001/api/rentals'\)) Tj
+0 -17 Td
+() Tj
+0 -17 Td
+(Small challenge:) Tj
+0 -17 Td
+(Open server.js and find app.get\('/api/rentals'\).) Tj
+0 -17 Td
+(Check what JSON data your backend sends to React.) Tj
+0 -17 Td
+
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+1689
+%%EOF

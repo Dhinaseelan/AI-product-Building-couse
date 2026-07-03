@@ -1,0 +1,492 @@
+.app-shell {
+  background: #0b1120;
+  isolation: isolate;
+  min-height: 100vh;
+  position: relative;
+}
+
+.app-shell.light-theme {
+  background: #f8fafc;
+}
+
+.background-video,
+.background-overlay {
+  height: 100%;
+  left: 0;
+  position: fixed;
+  top: 0;
+  width: 100%;
+}
+
+.background-video {
+  object-fit: cover;
+  z-index: 0;
+}
+
+.background-overlay {
+  background:
+    linear-gradient(180deg, rgba(11, 17, 32, 0.88), rgba(11, 17, 32, 0.97)),
+    radial-gradient(circle at top left, rgba(14, 165, 233, 0.12), transparent 72%);
+  z-index: 1;
+}
+
+.topbar,
+main {
+  position: relative;
+  z-index: 2;
+}
+
+.light-theme .background-overlay {
+  background: rgba(248, 250, 252, 0.9);
+}
+
+.topbar {
+  align-items: center;
+  backdrop-filter: blur(16px);
+  background: rgba(15, 23, 42, 0.9);
+  border-bottom: 1px solid rgba(148, 163, 184, 0.16);
+  display: flex;
+  justify-content: space-between;
+  padding: 18px 6vw;
+  position: sticky;
+  top: 0;
+  z-index: 2;
+}
+
+.brand {
+  align-items: center;
+  color: #f8fafc;
+  display: flex;
+  gap: 12px;
+  text-decoration: none;
+}
+
+.brand-mark {
+  align-items: center;
+  background: #0f766e;
+  border-radius: 8px;
+  color: #ffffff;
+  display: inline-flex;
+  font-weight: 800;
+  height: 44px;
+  justify-content: center;
+  width: 44px;
+}
+
+.brand strong,
+.brand small {
+  display: block;
+}
+
+.brand small {
+  color: #94a3b8;
+  font-size: 0.86rem;
+}
+
+.nav-links {
+  align-items: center;
+  display: flex;
+  gap: 10px;
+}
+
+.nav-links a,
+.theme-toggle {
+  border-radius: 8px;
+  color: #cbd5e1;
+  font: inherit;
+  font-weight: 700;
+  padding: 9px 12px;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease, transform 180ms ease;
+}
+
+.theme-toggle {
+  align-items: center;
+  background: rgba(15, 23, 42, 0.72);
+  border: 1px solid rgba(148, 163, 184, 0.35);
+  cursor: pointer;
+  display: inline-flex;
+  gap: 8px;
+  min-height: 40px;
+}
+
+.nav-links a:hover,
+.theme-toggle:hover {
+  background: rgba(148, 163, 184, 0.12);
+  color: #f8fafc;
+  transform: translateY(-1px);
+}
+
+.nav-links a.active {
+  background: rgba(20, 184, 166, 0.13);
+  color: #99f6e4;
+  font-weight: 700;
+}
+
+.toggle-track {
+  align-items: center;
+  background: rgba(148, 163, 184, 0.22);
+  border-radius: 999px;
+  display: inline-flex;
+  height: 20px;
+  padding: 3px;
+  width: 38px;
+}
+
+.toggle-thumb {
+  background: #5eead4;
+  border-radius: 999px;
+  box-shadow: 0 2px 8px rgba(45, 212, 191, 0.35);
+  display: block;
+  height: 14px;
+  transition: transform 180ms ease, background 180ms ease;
+  width: 14px;
+}
+
+.light-theme .toggle-thumb {
+  background: #0f766e;
+  transform: translateX(18px);
+}
+
+.light-theme .topbar {
+  background: rgba(255, 255, 255, 0.9);
+  border-bottom-color: #d8dee4;
+}
+
+.light-theme .brand {
+  color: #1f2937;
+}
+
+.light-theme .brand small,
+.light-theme p {
+  color: #64748b;
+}
+
+.light-theme .nav-links a,
+.light-theme .theme-toggle {
+  color: #475569;
+}
+
+.light-theme .theme-toggle {
+  background: #ffffff;
+}
+
+.light-theme .nav-links a:hover,
+.light-theme .theme-toggle:hover,
+.light-theme .nav-links a.active {
+  background: #e0f2f1;
+  color: #0f766e;
+}
+
+.page-section {
+  margin: 0 auto;
+  max-width: 1120px;
+  padding: 44px 24px;
+}
+
+.page-heading {
+  margin-bottom: 26px;
+  max-width: 680px;
+}
+
+.eyebrow {
+  color: #5eead4;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  margin: 0 0 8px;
+  text-transform: uppercase;
+}
+
+h1,
+h2,
+p {
+  margin-top: 0;
+}
+
+h1 {
+  color: #f8fafc;
+  font-size: 2.25rem;
+  line-height: 1.12;
+  margin-bottom: 12px;
+}
+
+h2 {
+  color: #f8fafc;
+  font-size: 1.25rem;
+  margin-bottom: 8px;
+}
+
+p {
+  color: #94a3b8;
+}
+
+.light-theme h1,
+.light-theme h2 {
+  color: #111827;
+}
+
+.light-theme .filters,
+.light-theme .empty-state,
+.light-theme .success-box {
+  background: #f8fafc;
+  border-color: #d8dee4;
+}
+
+.light-theme .add-rental-form,
+.light-theme .rental-card,
+.light-theme .detail-panel,
+.light-theme .inquiry-form {
+  background: #ffffff;
+  border-color: #d8dee4;
+}
+
+.light-theme label {
+  color: #334155;
+}
+
+.light-theme input,
+.light-theme select,
+.light-theme textarea {
+  background: #ffffff;
+  border-color: #cbd5e1;
+  color: #111827;
+}
+
+.light-theme .rent {
+  color: #0f766e;
+}
+
+.light-theme .tag-list span {
+  background: #eef2ff;
+  color: #3730a3;
+}
+
+.light-theme .button {
+  background: #ffffff;
+  border-color: #94a3b8;
+  color: #1f2937;
+}
+
+.light-theme .button.primary {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.filters {
+  align-items: end;
+  background: rgba(15, 23, 42, 0.82);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 8px;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 28px;
+  padding: 16px;
+}
+
+.add-rental-form {
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  box-shadow: 0 18px 40px rgba(2, 6, 23, 0.18);
+  border-radius: 8px;
+  display: grid;
+  gap: 14px;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin-bottom: 28px;
+  padding: 18px;
+}
+
+.add-rental-form h2,
+.add-rental-form textarea,
+.add-rental-form button,
+.add-rental-form p {
+  grid-column: 1 / -1;
+}
+
+label {
+  color: #e2e8f0;
+  display: grid;
+  font-weight: 700;
+  gap: 6px;
+}
+
+input,
+select,
+textarea {
+  background: rgba(2, 6, 23, 0.62);
+  border: 1px solid rgba(148, 163, 184, 0.24);
+  border-radius: 8px;
+  color: #f8fafc;
+  font: inherit;
+  padding: 10px 12px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: #14b8a6;
+  box-shadow: 0 0 0 3px rgba(20, 184, 166, 0.14);
+  outline: none;
+}
+
+textarea {
+  resize: vertical;
+}
+
+.rental-grid {
+  display: grid;
+  gap: 18px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.rental-card {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 8px;
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  overflow: hidden;
+  transition: box-shadow 200ms ease, transform 200ms ease;
+}
+
+.rental-card:hover {
+  border-color: rgba(20, 184, 166, 0.45);
+  box-shadow: 0 22px 45px rgba(2, 6, 23, 0.38);
+  transform: translateY(-3px);
+}
+
+.rental-card img {
+  height: 100%;
+  min-height: 260px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.card-body {
+  display: grid;
+  gap: 14px;
+  padding: 18px;
+}
+
+.rent {
+  color: #2dd4bf;
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.tag-list span {
+  background: rgba(148, 163, 184, 0.12);
+  border-radius: 999px;
+  color: #cbd5e1;
+  font-size: 0.86rem;
+  font-weight: 700;
+  padding: 6px 10px;
+}
+
+.card-actions {
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.button {
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.28);
+  border-radius: 8px;
+  color: #f8fafc;
+  cursor: pointer;
+  display: inline-flex;
+  font: inherit;
+  font-weight: 800;
+  justify-content: center;
+  padding: 10px 14px;
+  text-decoration: none;
+  transition: background 180ms ease, border-color 180ms ease, color 180ms ease,
+    transform 180ms ease;
+}
+
+.button:hover {
+  transform: translateY(-1px);
+}
+
+.button.primary {
+  background: #0f766e;
+  border-color: #0f766e;
+  color: #ffffff;
+}
+
+.button.primary:hover {
+  background: #115e59;
+  border-color: #115e59;
+}
+
+.empty-state,
+.success-box {
+  background: rgba(15, 23, 42, 0.86);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.detail-layout {
+  display: grid;
+  gap: 24px;
+  grid-template-columns: minmax(0, 1fr) 380px;
+}
+
+.detail-image {
+  border-radius: 8px;
+  height: 520px;
+  object-fit: cover;
+  width: 100%;
+}
+
+.detail-panel,
+.inquiry-form {
+  background: rgba(15, 23, 42, 0.9);
+  border: 1px solid rgba(148, 163, 184, 0.16);
+  border-radius: 8px;
+  display: grid;
+  gap: 16px;
+  padding: 22px;
+}
+
+.form-layout {
+  max-width: 760px;
+}
+
+@media (max-width: 860px) {
+  .topbar,
+  .rental-card,
+  .detail-layout {
+    display: grid;
+  }
+
+  .topbar {
+    gap: 14px;
+  }
+
+  .filters,
+  .add-rental-form,
+  .rental-grid,
+  .detail-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .rental-card {
+    grid-template-columns: 1fr;
+  }
+
+  .detail-image {
+    height: 320px;
+  }
+}

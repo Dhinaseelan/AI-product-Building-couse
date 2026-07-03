@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>City Weekend Planner - Project Report</title>
+    <style>
+      body {
+        margin: 0;
+        background: #f8fafc;
+        color: #111827;
+        font-family: Arial, Helvetica, sans-serif;
+        line-height: 1.6;
+      }
+
+      main {
+        max-width: 820px;
+        margin: 0 auto;
+        padding: 40px 24px;
+        background: #ffffff;
+      }
+
+      h1 {
+        margin-bottom: 4px;
+        color: #172554;
+        font-size: 34px;
+      }
+
+      h2 {
+        margin-top: 28px;
+        color: #0f766e;
+        font-size: 22px;
+      }
+
+      p {
+        margin: 8px 0;
+      }
+
+      ul {
+        padding-left: 22px;
+      }
+
+      li {
+        margin-bottom: 6px;
+      }
+
+      .meta {
+        color: #475569;
+        font-weight: 700;
+      }
+
+      .box {
+        margin-top: 16px;
+        padding: 14px 16px;
+        border: 1px solid #cbd5e1;
+        border-radius: 8px;
+        background: #f8fafc;
+      }
+
+      @media print {
+        body {
+          background: #ffffff;
+        }
+
+        main {
+          padding: 0;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>City Weekend Planner</h1>
+      <p class="meta">Week 3 | Days 11-15 | Larger Single-Page App</p>
+
+      <div class="box">
+        <p>
+          This project is a React single-page app that helps users find and plan
+          weekend places in a city. The app uses a larger local dataset, search,
+          category filters, sorting, saved places, notes, empty states, and
+          localStorage.
+        </p>
+      </div>
+
+      <h2>Project Goal</h2>
+      <p>
+        The goal of this project was to practice building a larger list-based
+        React app using local data and multiple UI controls.
+      </p>
+
+      <h2>Main Features Completed</h2>
+      <ul>
+        <li>Created a React + Vite project.</li>
+        <li>Created a local dataset in <strong>src/data/places.js</strong>.</li>
+        <li>Displayed city places as clean cards using <strong>map()</strong>.</li>
+        <li>Added a search bar to filter places.</li>
+        <li>Added category filter buttons.</li>
+        <li>Combined search and category filters together.</li>
+        <li>Added a sort dropdown for rating and name sorting.</li>
+        <li>Added an empty state when no places match the filters.</li>
+        <li>Added a reset button to clear filters.</li>
+        <li>Added Save/Saved button for each card.</li>
+        <li>Created a My Weekend Plan section for saved places.</li>
+        <li>Added note inputs for saved places.</li>
+        <li>Used localStorage to keep saved places and notes after refresh.</li>
+        <li>Improved layout with CSS and responsive styling.</li>
+      </ul>
+
+      <h2>React Concepts Practiced</h2>
+      <ul>
+        <li>Components and JSX</li>
+        <li>useState for user input and app state</li>
+        <li>useEffect for localStorage</li>
+        <li>Controlled inputs</li>
+        <li>List rendering with map()</li>
+        <li>Filtering arrays with filter()</li>
+        <li>Sorting arrays with sort()</li>
+        <li>Conditional rendering</li>
+        <li>Derived data from existing state</li>
+        <li>Reusable card layout</li>
+      </ul>
+
+      <h2>Important State Used</h2>
+      <ul>
+        <li><strong>searchText</strong>: stores what the user types in search.</li>
+        <li><strong>selectCategory</strong>: stores the selected category.</li>
+        <li><strong>sortBy</strong>: stores selected sorting option.</li>
+        <li><strong>savedPlaceIds</strong>: stores ids of saved places.</li>
+        <li><strong>notes</strong>: stores notes for saved places by place id.</li>
+      </ul>
+
+      <h2>Debugging Problems Solved</h2>
+      <ul>
+        <li>Fixed invalid hook call by moving useState inside App component.</li>
+        <li>Fixed search issue by correctly calling toLowerCase().</li>
+        <li>Fixed white screen caused by using place outside map().</li>
+        <li>Fixed category case comparison issue.</li>
+        <li>Checked localStorage behavior for saved places and notes.</li>
+      </ul>
+
+      <h2>Final Testing Checklist</h2>
+      <ul>
+        <li>Search works by name, area, and description.</li>
+        <li>Category filters show matching places.</li>
+        <li>Search and category filters work together.</li>
+        <li>Empty state appears when no result is found.</li>
+        <li>Sort dropdown changes card order.</li>
+        <li>Save and unsave buttons update the saved count.</li>
+        <li>My Weekend Plan shows saved places.</li>
+        <li>Notes can be typed for saved places.</li>
+        <li>Saved places and notes stay after browser refresh.</li>
+        <li>Layout works on desktop and mobile screens.</li>
+      </ul>
+
+      <h2>What I Learned</h2>
+      <p>
+        I learned how to build a larger React app by breaking the project into
+        small features. I practiced working with arrays, filters, state,
+        conditional rendering, localStorage, and simple responsive UI design.
+      </p>
+    </main>
+  </body>
+</html>

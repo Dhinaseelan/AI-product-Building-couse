@@ -1,0 +1,93 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 2351 >>
+stream
+BT /F1 18 Tf 50 792 Td (Weekend Budget Splitter - Project Notes) Tj ET
+BT /F1 11 Tf 50 776 Td () Tj ET
+BT /F1 11 Tf 50 760 Td (Project Type: React Week 2 Day 8) Tj ET
+BT /F1 11 Tf 50 744 Td () Tj ET
+BT /F1 11 Tf 50 728 Td (Main Goal) Tj ET
+BT /F1 11 Tf 50 712 Td (Build a small budget calculator for a weekend trip.) Tj ET
+BT /F1 11 Tf 50 696 Td (The app helps users enter a budget, add spendings, and split the cost between people.) Tj ET
+BT /F1 11 Tf 50 680 Td () Tj ET
+BT /F1 11 Tf 50 664 Td (Main Features) Tj ET
+BT /F1 11 Tf 50 648 Td (- Enter trip name) Tj ET
+BT /F1 11 Tf 50 632 Td (- Enter number of people) Tj ET
+BT /F1 11 Tf 50 616 Td (- Enter total budget) Tj ET
+BT /F1 11 Tf 50 600 Td (- Choose a spending category) Tj ET
+BT /F1 11 Tf 50 584 Td (- Enter spending amount) Tj ET
+BT /F1 11 Tf 50 568 Td (- Add spending to the list) Tj ET
+BT /F1 11 Tf 50 552 Td (- Show total spent) Tj ET
+BT /F1 11 Tf 50 536 Td (- Show remaining budget) Tj ET
+BT /F1 11 Tf 50 520 Td (- Show total share per person) Tj ET
+BT /F1 11 Tf 50 504 Td (- Show each spending split per person) Tj ET
+BT /F1 11 Tf 50 488 Td () Tj ET
+BT /F1 11 Tf 50 472 Td (React Concepts Used) Tj ET
+BT /F1 11 Tf 50 456 Td (1. useState) Tj ET
+BT /F1 11 Tf 50 440 Td (Used to store form values and spending list.) Tj ET
+BT /F1 11 Tf 50 424 Td () Tj ET
+BT /F1 11 Tf 50 408 Td (2. Object State) Tj ET
+BT /F1 11 Tf 50 392 Td (formData stores tripName, people, budget, category, and amount.) Tj ET
+BT /F1 11 Tf 50 376 Td () Tj ET
+BT /F1 11 Tf 50 360 Td (3. Array State) Tj ET
+BT /F1 11 Tf 50 344 Td (expenses stores every added spending as an object.) Tj ET
+BT /F1 11 Tf 50 328 Td () Tj ET
+BT /F1 11 Tf 50 312 Td (4. map\(\)) Tj ET
+BT /F1 11 Tf 50 296 Td (Used to display every spending item on the screen.) Tj ET
+BT /F1 11 Tf 50 280 Td () Tj ET
+BT /F1 11 Tf 50 264 Td (5. reduce\(\)) Tj ET
+BT /F1 11 Tf 50 248 Td (Used to calculate total spent from the expenses array.) Tj ET
+BT /F1 11 Tf 50 232 Td () Tj ET
+BT /F1 11 Tf 50 216 Td (6. Props) Tj ET
+BT /F1 11 Tf 50 200 Td (ExpenseItem receives category, amount, sharePerPerson, and peopleCount as props.) Tj ET
+BT /F1 11 Tf 50 184 Td () Tj ET
+BT /F1 11 Tf 50 168 Td (Important Formulas) Tj ET
+BT /F1 11 Tf 50 152 Td (Total spent = sum of all expense amounts) Tj ET
+BT /F1 11 Tf 50 136 Td (Remaining budget = total budget - total spent) Tj ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 732 >>
+stream
+BT /F1 11 Tf 50 792 Td (Share per person = total spent / people count) Tj ET
+BT /F1 11 Tf 50 776 Td (Each spending share = spending amount / people count) Tj ET
+BT /F1 11 Tf 50 760 Td () Tj ET
+BT /F1 11 Tf 50 744 Td (Important Learning) Tj ET
+BT /F1 11 Tf 50 728 Td (Input values are stored as text, so Number\(\) is used before calculation.) Tj ET
+BT /F1 11 Tf 50 712 Td (Derived values like totalSpent and perPerson do not need separate state.) Tj ET
+BT /F1 11 Tf 50 696 Td (They can be calculated from existing state.) Tj ET
+BT /F1 11 Tf 50 680 Td () Tj ET
+BT /F1 11 Tf 50 664 Td (Component Created) Tj ET
+BT /F1 11 Tf 50 648 Td (ExpenseItem.jsx displays one spending row with category, total amount, and per-person share.) Tj ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000121 00000 n 
+0000000191 00000 n 
+0000002594 00000 n 
+0000002720 00000 n 
+0000003503 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+3629
+%%EOF
